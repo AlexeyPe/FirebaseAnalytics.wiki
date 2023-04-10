@@ -64,7 +64,7 @@ dependencies {
 4. Нажмите Sync Now
 * Вы настроили gradle
 
-#### Вы закончили установку плагина
+#### Вы закончили установку плагина 🎉🎉🎉
 
 Рекомендуется для чтения:
 1. [Код [RU] 📃](https://github.com/Qumico/FirebaseAnalytics/wiki/Код-%5BRU%5D)
