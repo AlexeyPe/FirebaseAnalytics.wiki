@@ -10,4 +10,4 @@
   adb shell setprop debug.firebase.analytics.app PACKAGE_NAME
   adb shell setprop debug.firebase.analytics.app .none.
 ```
-4. That's it. DebugView is faster, but also with a delay, it may take a few minutes to connect (try sending LogEvent in debug mode)
+4. DebugView is faster, but also with a delay, it may take a few minutes to connect (try sending LogEvent in debug mode)
