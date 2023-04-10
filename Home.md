@@ -1,5 +1,5 @@
 # Install Library
 
-[Установка библиотеки [RU]](https://console.firebase.google.com/u/0/?hl=ru)
+[Установка плагина [RU]](https://github.com/Qumico/FirebaseAnalytics/wiki/Установка-плагина-%5BRU%5D)
 
 Install Library [EN]
