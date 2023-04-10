@@ -1,4 +1,4 @@
-*[HOME 🏠](https://github.com/Qumico/FirebaseAnalytics/wiki)*
+*[HOME](https://github.com/Qumico/FirebaseAnalytics/wiki)*
 
 *Install plugin ⚙*
 
