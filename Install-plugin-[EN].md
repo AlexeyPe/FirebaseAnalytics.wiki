@@ -5,8 +5,9 @@ You will need to install this plugin wrapper, plugin for android and configure G
 #### 🧾Install plugin
 1. Have you installed this plugin from Godot > AssetLib
 2. The plugin was added to `res://addons/FirebaseAnalytics`
-3. Project > Install android build template - this will add the `res://android` folder (May be displayed after reboot) > rmb - open in explorer
-4. Move android plugin from `res://addons/FirebaseAnalytics/ForAndroidPluginFolder` to `res://android/plugins` (AFirebase.aar and AFirebase.gdap)
+3. Enable the plugin. Project > Project Settings > Plugins > Firebase Analytics: true
+4. Project > Install android build template - this will add the `res://android` folder (May be displayed after reboot) > rmb - open in explorer
+5. Move android plugin from `res://addons/FirebaseAnalytics/ForAndroidPluginFolder` to `res://android/plugins` (AFirebase.aar and AFirebase.gdap)
 * Have you installed the plugin
 
 #### 📱Configuring Godot android export
