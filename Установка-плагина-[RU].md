@@ -3,8 +3,9 @@
 #### 🧾Установка плагина
 1. Вы установили этот плагин из Godot > AssetLib
 2. Плагин добавился в `res://addons/FirebaseAnalytics`
-3. Проект > Установить шаблон сборки андроид - это добавит папку `res://android` (Может отобразиться после перезагрузки) > пкм - открыть в проводнике
-4. Перенести андроид плагин из `res://addons/FirebaseAnalytics/ForAndroidPluginFolder` в `res://android/plugins` (AFirebase.aar и AFirebase.gdap)
+3. Включите плагин. Проект > Настройки проекта > Плагины > Firebase Analytics: true
+4. Проект > Установить шаблон сборки андроид - это добавит папку `res://android` (Может отобразиться после перезагрузки) > пкм - открыть в проводнике
+5. Перенести андроид плагин из `res://addons/FirebaseAnalytics/ForAndroidPluginFolder` в `res://android/plugins` (AFirebase.aar и AFirebase.gdap)
 * Вы установили плагин
 
 #### 📱Настройка Godot android export
