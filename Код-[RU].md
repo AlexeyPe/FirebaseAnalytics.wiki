@@ -2,6 +2,16 @@
 
 Для написания кода используйте Firebase синглтон обёртку (этот плагин является обёрткой для плагина Android).
 
+#### Events пример
+``` gdscript
+  # Отправит кастомное событие 'died' с параметром 'cause', тип этого параметра - string
+  Firebase.logEvent("died", {"cause": {"value": cause, "type": "string"}})
+  # Есть список рекомедумых событий от firebase, это одно из них
+  logEvent_TutorialBegin()
+  # Ещё одно рекомендуемое событие, для которого была создана быстрая обёртка (value должно быть float, на стороне java оно станет double)
+  logEvent_EarnVirtualCurrency("gold", 10.0)
+```
+
 Вот код, который вы будете использовать:
 
 #### Events
