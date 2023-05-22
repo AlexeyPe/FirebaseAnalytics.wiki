@@ -1,3 +1,16 @@
+To write code, use the Firebase singleton wrapper (this plugin is a wrapper for the Android plugin).
+
+Here is the code you will use:
+#### Events example
+``` gdscript
+  # Will send a custom 'died' event with the 'cause' parameter, the type of this parameter is string
+  Firebase.LogEvent("died", {"cause": {"value": cause, "type": "string"}})
+  # There is a list of recommended events from firebase, this is one of them
+  logEvent_TutorialBegin()
+  # Another recommended event for which a quick wrapper was created (value should be float, on the java side it will become double)
+  logEvent_EarnVirtualCurrency("gold", 10.0)
+```
+
 #### Events
 ``` gdscript
   logEvent(event, params: Dictionary);
